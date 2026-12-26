@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A361C"/>
+      <stop offset="55%" stop-color="#14532D"/>
+      <stop offset="100%" stop-color="#0C4A6E"/>
+    </linearGradient>
+    <linearGradient id="sunGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hill1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E7E34" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#0A361C" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="420" rx="28" fill="url(#bgGrad)"/>
+
+  <!-- Subtle sunlit hills & mountain silhouettes (Fergana Valley vibe) -->
+  <circle cx="1050" cy="110" r="190" fill="url(#sunGlow)"/>
+  <path d="M 680 420 L 840 210 L 960 280 L 1100 170 L 1280 310 L 1280 420 Z" fill="#FFFFFF" fill-opacity="0.06"/>
+  <path d="M 520 420 Q 760 290 1000 340 T 1280 320 L 1280 420 Z" fill="url(#hill1)"/>
+
+  <!-- Stylized orchard tree on right -->
+  <g transform="translate(960, 75)">
+    <rect x="76" y="160" width="24" height="115" rx="10" fill="#78350F"/>
+    <circle cx="88" cy="120" r="82" fill="#22C55E" fill-opacity="0.9"/>
+    <circle cx="42" cy="145" r="52" fill="#16A34A"/>
+    <circle cx="136" cy="145" r="52" fill="#15803D"/>
+    <!-- Apples -->
+    <circle cx="62" cy="108" r="11" fill="#EF4444"/>
+    <circle cx="112" cy="126" r="11" fill="#EF4444"/>
+    <circle cx="88" cy="76" r="10" fill="#F59E0B"/>
+    <circle cx="46" cy="156" r="10" fill="#EF4444"/>
+    <circle cx="132" cy="158" r="10" fill="#F59E0B"/>
+    <!-- Viewfinder AI frame around tree -->
+    <path d="M -25 38 L -25 6 L 12 6" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 202 38 L 202 6 L 165 6" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+    <path d="M -25 225 L -25 257 L 12 257" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 202 225 L 202 257 L 165 257" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+    <!-- AI Sparkle -->
+    <path d="M 185 52 L 191 66 L 205 72 L 191 78 L 185 92 L 179 78 L 165 72 L 179 66 Z" fill="#FBBF24"/>
+  </g>
+
+  <!-- Left Content -->
+  <g transform="translate(64, 56)">
+    <!-- Top Pill -->
+    <rect x="0" y="0" width="335" height="40" rx="20" fill="#FFFFFF" fill-opacity="0.16" stroke="#FBBF24" stroke-width="2"/>
+    <text x="168" y="26" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FEF3C7">O'ZBEKISTON BOG'BONLARI UCHUN</text>
+
+    <!-- Main Title -->
+    <text x="0" y="122" font-family="DejaVu Sans, Arial, sans-serif" font-size="68" font-weight="bold" fill="#FFFFFF">AI BOG'BON</text>
+    <text x="458" y="122" font-family="DejaVu Sans, Arial, sans-serif" font-size="34" font-weight="bold" fill="#FBBF24">PRO</text>
+
+    <!-- Subtitle -->
+    <text x="0" y="168" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="600" fill="#E2F7E9">Ko'chat aniqlash • Kasallik tashxisi • Videodarslar • Oflayn qo'llanmalar</text>
+    <text x="0" y="202" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#CBD5E1">50–60 yoshli bog'bonlar uchun quyosh nurida aniq ko'rinadigan 4 ta sodda ekran</text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(0, 240)">
+      <rect x="0" y="0" width="188" height="46" rx="14" fill="#FFFFFF" fill-opacity="0.95"/>
+      <text x="94" y="29" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D">Gemini Vision AI</text>
+
+      <rect x="202" y="0" width="184" height="46" rx="14" fill="#FFFFFF" fill-opacity="0.95"/>
+      <text x="294" y="29" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#0C4A6E">Ovozli + TTS</text>
+
+      <rect x="400" y="0" width="194" height="46" rx="14" fill="#FEF3C7"/>
+      <text x="497" y="29" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#92400E">100% Oflayn Rejim</text>
+
+      <rect x="608" y="0" width="174" height="46" rx="14" fill="#DCFCE7"/>
+      <text x="695" y="29" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D">Flutter Android</text>
+    </g>
+  </g>
+</svg>
